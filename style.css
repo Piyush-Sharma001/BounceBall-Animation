@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    position: absolute;
+    height:100%;
+    width: 100%;
+    background-color: rgb(205, 229, 29);
+    /* border-bottom:2px solid black; */
+}
+.container h1{
+   z-index: -3;
+   opacity:1.2;
+   height:100%;
+   width: 100%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-size: 100px;
+}
+
+.Ball{
+    opacity: 0.5;
+    background:linear-gradient(rgb(35, 46, 255), rgb(52, 223, 14) );
+    border-radius: 50px;
+    position: absolute;
+    bottom: 0;
+    height: 100px;
+    width: 100px;
+    animation: bouncex 5s linear infinite alternate,   bouncey 1s ease-in infinite alternate-reverse;
+
+
+}
+@keyframes bouncex {
+   from{
+      left:0;
+   }
+   to{
+      left:92%;
+   }
+}
+@keyframes bouncey {
+   from{
+      top:0;
+   }
+   to{
+      top:83%;
+   }
+}
